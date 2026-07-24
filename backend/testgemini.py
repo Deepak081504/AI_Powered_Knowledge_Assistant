@@ -1,0 +1,21 @@
+from google import genai
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+api_key = os.getenv("GEMINI_API_KEY")
+print("API Key:", api_key[:10], "...")
+
+client = genai.Client(api_key=api_key)
+
+try:
+    models = client.models.list()
+
+    print("\nAvailable Models:\n")
+
+    for model in models:
+        print(model.name)
+
+except Exception as e:
+    print(e)

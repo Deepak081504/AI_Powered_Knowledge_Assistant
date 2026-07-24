@@ -1,0 +1,15 @@
+Project Development Guidelines
+
+Technology Stack:
+Backend: FastAPI
+Frontend: React
+Database: PostgreSQL
+
+Coding Standards:
+Follow PEP8 coding standards.
+
+Version Control:
+All code changes must be committed to Git.
+
+Code Reviews:
+Every pull request requires at least one reviewer approval.

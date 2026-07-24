@@ -1,0 +1,21 @@
+from pydantic import BaseModel
+from datetime import datetime
+
+
+class ChatRequest(BaseModel):
+    question: str
+
+
+class ChatResponse(BaseModel):
+    answer: str
+    sources: list[str]
+
+
+class ConversationResponse(BaseModel):
+    id: int
+    question: str
+    answer: str
+    created_at: datetime
+
+    class Config:
+        from_attributes = True

@@ -1,0 +1,13 @@
+IT Security Policy
+
+Password Policy:
+Passwords must contain at least 8 characters and include uppercase, lowercase, numbers, and special characters.
+
+VPN Access:
+Remote employees must use the company VPN.
+
+Data Security:
+Confidential company information must not be shared with external parties.
+
+Device Usage:
+Only company-approved software may be installed on company devices.
